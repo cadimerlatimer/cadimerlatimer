@@ -27,7 +27,7 @@ I bring a safety-first approach to identifying operational issues, documenting e
 *Port Authority PATH and Shimmick Construction*
 
 - Personally performed pre-service inspections on light rail transit (LRT) equipment to assess operational safety and readiness before entering passenger or active service.
-- Troubleshot mechanical, electrical, braking, and vehicle control-system problems, using established procedures to identify faults and determine appropriate next steps.
+- Troubleshot mechanical, electrical, braking, and vehicle control-system problems during pre-service LRT checks, including using the onboard fault/breaker board to assess faults and a designated key to engage authorized vehicle operating modes according to procedures.
 - Identified, documented, and reported equipment defects and service-readiness concerns, coordinating escalation and corrective follow-up where needed.
 - Worked in safety-critical rail environments requiring sound judgment, clear technical communication, and consistent procedural compliance.
 
