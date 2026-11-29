@@ -28,6 +28,7 @@ I bring a safety-first approach to identifying operational issues, documenting e
 
 - Personally performed pre-service inspections on light rail transit (LRT) equipment to assess operational safety and readiness before entering passenger or active service.
 - Troubleshot mechanical, electrical, braking, and vehicle control-system problems during pre-service LRT checks, including using the onboard fault/breaker board to assess faults and a designated key to engage authorized vehicle operating modes according to procedures.
+- Responded to LRT system failures by following authorized pantograph-lowering, system-reset, and reconnection procedures, and evaluated vehicle readiness before returning equipment to service.
 - Identified, documented, and reported equipment defects and service-readiness concerns, coordinating escalation and corrective follow-up where needed.
 - Worked in safety-critical rail environments requiring sound judgment, clear technical communication, and consistent procedural compliance.
 
