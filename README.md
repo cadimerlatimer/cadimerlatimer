@@ -1,19 +1,19 @@
 # Cadimer Latimer Jr.
 
-**Technical Operations & Reliability | Rail & Fleet Safety | Equipment Inspection | Incident Response | Team Leadership**
+**Technical Operations & Reliability | Hands-On Rail Systems Troubleshooting | Safety Inspections | Incident Response | Team Leadership**
 
 📍 New Jersey, USA
 
 ## Professional Profile
 
-I am a technical operations and transportation safety professional with more than eight years of experience in regulated, equipment-intensive environments. My background spans locomotive and train operations, equipment-readiness inspections, real-time incident response, multi-site service coordination, and supervisory leadership.
+I am a technical operations and transportation safety professional with more than eight years of experience in regulated, equipment-intensive environments. My background spans locomotive and light rail operations, hands-on troubleshooting of mechanical, electrical, braking, and control systems, equipment-readiness inspections, defect reporting, real-time incident response, multi-site service coordination, and supervisory leadership.
 
 I bring a safety-first approach to identifying operational issues, documenting equipment or service concerns, coordinating corrective action, maintaining reliable schedules, and coaching teams. I am interested in opportunities across **engineering and technical services, facilities operations, infrastructure reliability, transportation systems, and operations leadership**.
 
 ## Core Strengths
 
-- **Equipment inspection and reliability:** Structured pre-service checks, defect awareness, equipment readiness, and escalation of maintenance needs
-- **Troubleshooting and incident response:** Assessing operational disruptions, prioritizing risk, coordinating technical follow-up, and supporting safe service recovery
+- **Equipment inspection and reliability:** Pre-service light rail transit (LRT) inspections, equipment-readiness verification, defect identification and reporting, and escalation of maintenance needs
+- **Hands-on rail systems troubleshooting:** Personally diagnosed and troubleshot mechanical, electrical, braking, and vehicle control-system issues during pre-service readiness checks; identified and documented defects, with further corrective work escalated as needed
 - **Maintenance coordination and records:** Service-readiness follow-up, accurate event documentation, scheduled checks, and procedural consistency
 - **Multi-site operations:** Live monitoring, dispatch coordination, schedule adherence, and communication across operating locations
 - **Safety and compliance:** Safety-focused decision-making, established procedures, regulated operations, and ADA/accessibility awareness
@@ -26,9 +26,10 @@ I bring a safety-first approach to identifying operational issues, documenting e
 ### Train Engineer / Locomotive Engineer
 *Port Authority PATH and Shimmick Construction*
 
-- Applied established safety procedures and pre-service equipment checks before entering active rail operations.
-- Assessed operating conditions, recognized potential service-readiness concerns, and communicated issues through appropriate channels.
-- Worked in safety-critical environments requiring sound judgment, precise communication, and consistent procedural compliance.
+- Personally performed pre-service inspections on light rail transit (LRT) equipment to assess operational safety and readiness before entering passenger or active service.
+- Troubleshot mechanical, electrical, braking, and vehicle control-system problems, using established procedures to identify faults and determine appropriate next steps.
+- Identified, documented, and reported equipment defects and service-readiness concerns, coordinating escalation and corrective follow-up where needed.
+- Worked in safety-critical rail environments requiring sound judgment, clear technical communication, and consistent procedural compliance.
 
 ### Lead Supervisor — Transportation Operations
 *First Transit*
@@ -43,11 +44,11 @@ I bring a safety-first approach to identifying operational issues, documenting e
 - Supported transportation operations involving up to **2,500 scheduled passenger trips**.
 - Coordinated service-control functions across **eight operating bases**.
 - Helped teams identify, document, escalate, and resolve real-time service exceptions.
-- Applied disciplined rail safety inspections and readiness practices in equipment-intensive operations.
+- Performed hands-on LRT mechanical, electrical, braking, and control-system troubleshooting alongside structured safety inspections and defect reporting before equipment entered service.
 
 ## How My Experience Transfers to Technical Services
 
-My experience offers practical strengths relevant to engineering operations and facilities support: **inspection discipline, reliability-focused operations, careful documentation, incident triage, maintenance coordination, staff training, and cross-team communication**. I am motivated to apply these skills to more technical equipment and infrastructure environments while continuing to develop role-specific systems expertise.
+My experience offers practical strengths relevant to engineering operations and facilities support: **hands-on troubleshooting, mechanical and electrical fault identification, braking and control-system checks, pre-service inspection discipline, reliability-focused operations, defect documentation, maintenance coordination, staff training, and cross-team communication**. I am motivated to apply these skills to more technical equipment and infrastructure environments while continuing to develop role-specific systems expertise.
 
 ## Featured Portfolio
 
